@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maraj Street Apartments — Furnished Apartments in Trinidad &amp; Tobago</title>
+<meta name="description" content="Furnished apartments on Maraj Street, Trinidad. Message us on WhatsApp to check availability.">
+<meta property="og:title" content="Maraj Street Apartments">
+<meta property="og:description" content="Furnished apartments in Trinidad &amp; Tobago, ready when you are.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#182620;
+    --teal:#123028;
+    --teal-2:#0d2620;
+    --sand:#F1E8D7;
+    --sand-2:#E7D9BC;
+    --wood:#8B5A34;
+    --gold:#C79A57;
+    --whatsapp:#25D366;
+    --whatsapp-dark:#1DA851;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    color:var(--ink);
+    background:var(--sand);
+    font-family:'Work Sans', sans-serif;
+    font-weight:400;
+    line-height:1.55;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    line-height:1.05;
+    margin:0;
+  }
+  a{color:inherit;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+  .eyebrow{
+    font-family:'Work Sans', sans-serif;
+    font-size:12.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  /* ---------- diamond divider (echoes the apartment's floor tile) ---------- */
+  .diamonds{
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    padding:34px 0;
+  }
+  .diamonds span{
+    width:9px;height:9px;
+    background:var(--gold);
+    transform:rotate(45deg);
+    display:block;
+  }
+  .diamonds span:nth-child(3n+2){background:var(--wood);}
+  .diamonds.on-dark span{background:var(--gold);opacity:.85;}
+
+  /* ---------- header ---------- */
+  header{
+    position:absolute;
+    top:0;left:0;right:0;
+    z-index:5;
+    padding:26px 0;
+  }
+  header .wrap{display:flex;align-items:center;justify-content:space-between;}
+  .logo{
+    color:var(--sand);
+    font-family:'Fraunces', serif;
+    font-size:18px;
+    letter-spacing:.03em;
+  }
+  nav{display:flex;align-items:center;gap:28px;}
+  nav a.navlink{
+    color:var(--sand);
+    text-decoration:none;
+    font-size:14px;
+    letter-spacing:.03em;
+    opacity:.85;
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+  }
+  nav a.navlink:hover{opacity:1;border-color:var(--gold);}
+  @media (max-width:620px){ nav a.navlink{display:none;} }
+
+  .btn-wa{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:var(--whatsapp);
+    color:#0b1f14;
+    font-weight:600;
+    font-size:14.5px;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:100px;
+    transition:background .18s ease, transform .18s ease;
+  }
+  .btn-wa:hover{background:var(--whatsapp-dark);transform:translateY(-1px);}
+  .btn-wa svg{width:17px;height:17px;flex:none;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex;
+    align-items:flex-end;
+    background:
+      linear-gradient(180deg, rgba(13,32,26,.55) 0%, rgba(13,32,26,.35) 30%, rgba(11,23,19,.88) 100%),
+      url('bedroom.jpg') center 30% / cover no-repeat;
+  }
+  .hero-inner{padding:0 0 76px;color:var(--sand);}
+  .hero .eyebrow{color:var(--gold);margin-bottom:18px;}
+  .hero h1{
+    font-size:clamp(40px, 7vw, 76px);
+    color:var(--sand);
+    max-width:14ch;
+  }
+  .hero .sub{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-weight:400;
+    font-size:clamp(17px,2.2vw,21px);
+    color:#D9CBA8;
+    margin:20px 0 32px;
+    max-width:38ch;
+  }
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
+  .tel-inline{
+    color:var(--sand);
+    text-decoration:none;
+    font-size:14.5px;
+    opacity:.8;
+    border-bottom:1px solid rgba(241,232,215,.35);
+    padding-bottom:2px;
+  }
+  .tel-inline:hover{opacity:1;}
+
+  /* ---------- glance strip ---------- */
+  .glance{background:var(--sand);padding-bottom:10px;}
+  .glance-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:36px;
+    padding-bottom:64px;
+  }
+  @media (max-width:760px){ .glance-grid{grid-template-columns:1fr;gap:34px;} }
+  .glance-item{border-top:1px solid var(--wood);padding-top:18px;}
+  .glance-item h3{font-size:21px;font-weight:500;margin-bottom:8px;}
+  .glance-item p{margin:0;font-size:15px;color:#3c4a41;max-width:32ch;}
+
+  /* ---------- gallery ---------- */
+  .gallery{background:var(--sand-2);padding:78px 0 84px;}
+  .section-head{max-width:56ch;margin-bottom:44px;}
+  .section-head .eyebrow{color:var(--wood);margin-bottom:14px;}
+  .section-head h2{font-size:clamp(28px,4vw,40px);}
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+  }
+  @media (max-width:760px){ .gallery-grid{grid-template-columns:1fr;} }
+  figure{margin:0;}
+  .gallery-grid img{
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    border-radius:2px;
+    opacity:0;
+    transform:translateY(14px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .gallery-grid img.in-view{opacity:1;transform:none;}
+  figcaption{
+    margin-top:12px;
+    font-size:12.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--wood);
+    font-weight:600;
+  }
+
+  /* ---------- about ---------- */
+  .about{background:var(--sand);padding:86px 0;}
+  .about-inner{max-width:62ch;}
+  .about .eyebrow{color:var(--wood);margin-bottom:18px;}
+  .about p.lead{
+    font-family:'Fraunces', serif;
+    font-weight:400;
+    font-style:italic;
+    font-size:clamp(21px,2.6vw,27px);
+    line-height:1.4;
+    margin:0 0 22px;
+    color:#1b2b23;
+  }
+  .about p.body-text{font-size:16px;color:#3c4a41;max-width:56ch;}
+
+  /* ---------- contact ---------- */
+  .contact{
+    background:var(--teal);
+    color:var(--sand);
+    padding:92px 0 76px;
+    text-align:center;
+  }
+  .contact .eyebrow{color:var(--gold);}
+  .contact h2{
+    color:var(--sand);
+    font-size:clamp(30px,5vw,48px);
+    max-width:16ch;
+    margin:18px auto 14px;
+  }
+  .contact p.sub{
+    max-width:44ch;
+    margin:0 auto 38px;
+    color:#CBD8CE;
+    font-size:16px;
+  }
+  .contact-actions{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:22px;
+  }
+  .btn-wa.large{padding:16px 30px;font-size:16px;}
+  .contact-details{display:flex;gap:26px;flex-wrap:wrap;justify-content:center;font-size:14.5px;color:#B9C7BC;}
+  .contact-details a{text-decoration:none;color:inherit;border-bottom:1px solid rgba(185,199,188,.35);padding-bottom:2px;}
+  .contact-details a:hover{color:var(--sand);border-color:var(--gold);}
+
+  /* ---------- footer ---------- */
+  footer{
+    background:var(--teal-2);
+    color:#8FA096;
+    padding:26px 0;
+    font-size:13px;
+  }
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+  footer a{color:#B9C7BC;text-decoration:none;}
+  footer a:hover{color:var(--sand);}
+
+  /* ---------- a11y / motion ---------- */
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--gold);
+    outline-offset:3px;
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .gallery-grid img{transition:none;opacity:1;transform:none;}
+    .btn-wa{transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Maraj Street</div>
+    <nav>
+      <a class="navlink" href="#stay">Stay</a>
+      <a class="navlink" href="#gallery">Gallery</a>
+      <a class="navlink" href="#enquire">Enquire</a>
+      <a class="btn-wa" href="https://wa.me/18683150625" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2zm5.8 14.06c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08 1-2.37.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.81 2 .88 2.15.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.64.77 1.92.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="eyebrow">Furnished Apartments · Trinidad &amp; Tobago</div>
+    <h1>Maraj Street Apartments</h1>
+    <p class="sub">Comfortably furnished, quietly kept, and a message away.</p>
+    <div class="hero-cta">
+      <a class="btn-wa large" href="https://wa.me/18683150625" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2zm5.8 14.06c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08 1-2.37.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.81 2 .88 2.15.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.64.77 1.92.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+        Message us to check availability
+      </a>
+      <a class="tel-inline" href="tel:+18683150625">+1 (868) 315-0625</a>
+    </div>
+  </div>
+</section>
+
+<section class="glance" id="stay">
+  <div class="wrap">
+    <div class="diamonds"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="glance-grid">
+      <div class="glance-item">
+        <h3>Rainfall shower</h3>
+        <p>Fully tiled bathroom with a proper overhead rain shower — not the trickle you get in most short-lets.</p>
+      </div>
+      <div class="glance-item">
+        <h3>Room to sit and eat</h3>
+        <p>A real dining table that seats the whole group, not a breakfast bar pushed against a wall.</p>
+      </div>
+      <div class="glance-item">
+        <h3>A bedroom that's actually quiet</h3>
+        <p>Warm lighting, a proper headboard, and linens that are changed between every stay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Inside the apartment</div>
+      <h2>What you're actually booking</h2>
+    </div>
+    <div class="gallery-grid">
+      <figure>
+        <img src="bedroom.jpg" alt="Bedroom with queen bed, warm bedside lamps and a faux-fur throw" loading="lazy">
+        <figcaption>Bedroom</figcaption>
+      </figure>
+      <figure>
+        <img src="dining.jpg" alt="Wooden dining table set for four on patterned tile flooring" loading="lazy">
+        <figcaption>Dining area</figcaption>
+      </figure>
+      <figure>
+        <img src="bathroom.jpg" alt="Tiled bathroom with overhead rainfall shower and shelf niche" loading="lazy">
+        <figcaption>Bathroom</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-inner">
+    <div class="eyebrow">About the place</div>
+    <p class="lead">Furnished, fitted out, and ready before you get here.</p>
+    <p class="body-text">Maraj Street Apartments are kept simple on purpose — clean lines, warm materials, nothing you have to bring yourself. Every unit comes furnished and ready to move into, so there's no shopping for a bed frame or a dining table before you can actually live in it. Message us on WhatsApp for current availability and rates.</p>
+  </div>
+</section>
+
+<section class="contact" id="enquire">
+  <div class="wrap">
+    <div class="eyebrow">Get in touch</div>
+    <h2>Ask about availability</h2>
+    <p class="sub">Send a message with your dates and how many are staying — we'll reply with what's open and the rate.</p>
+    <div class="contact-actions">
+      <a class="btn-wa large" href="https://wa.me/18683150625" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2zm5.8 14.06c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08 1-2.37.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.81 2 .88 2.15.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.64.77 1.92.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+        Message on WhatsApp
+      </a>
+      <div class="contact-details">
+        <a href="tel:+18683150625">+1 (868) 315-0625</a>
+        <a href="mailto:ramrajcarl@gmail.com">ramrajcarl@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Maraj Street Apartments, Trinidad &amp; Tobago</span>
+    <a href="mailto:ramrajcarl@gmail.com">ramrajcarl@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in-view'); });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.gallery-grid img').forEach(img => io.observe(img));
+  } else {
+    document.querySelectorAll('.gallery-grid img').forEach(img => img.classList.add('in-view'));
+  }
+</script>
+
+</body>
+</html>
